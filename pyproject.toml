@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "starstrike"
+version = "0.1.0"
+description = "A space-themed, single-player Pong game built with Pygame."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pygame-ce>=2.5.3",
+]
+
+[project.optional-dependencies]
+web = [
+    "pygbag>=0.9",
+]
+
+[project.scripts]
+starstrike = "starstrike.game:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+exclude = ["tests*"]
